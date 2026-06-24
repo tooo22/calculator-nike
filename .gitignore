@@ -1,0 +1,8 @@
+# Ignore database config files or keep it if it's template?
+# Usually we keep config.php if it's default, but let's exclude uploads/
+uploads/
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
